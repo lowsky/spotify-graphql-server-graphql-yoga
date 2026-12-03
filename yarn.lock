@@ -1125,10 +1125,10 @@
     picomatch "^4.0.2"
     resolve-from "^5.0.0"
 
-"@vercel/node@33.0.0":
-  version "33.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/node/-/node-33.0.0.tgz#32a798099afbc5d9510852e91713bc9c05addb1d"
-  integrity sha512-aMjy06nwCgcuQO/1dNn0sqT0xbpb+mjWO4LyoplJSJNQd5VeKs0MpKJ83cVHQSA7eDjAIDqdKBwD2uCkPCV78Q==
+"@vercel/node@35.0.0":
+  version "35.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/node/-/node-35.0.0.tgz#9823d4da793c6d19dd52f0c1596061ce991bbcdf"
+  integrity sha512-qqxA1GhjP7NYT1Y+6pACVLB+mAbWKJfeGpC1beA4i7untsDCxb12ptdjGGN2+NjD3Jgm2swNlHOyZcmjeF0Hjw==
   dependencies:
     "@edge-runtime/node-utils" "2.3.0"
     "@edge-runtime/primitives" "4.1.0"
