@@ -29,7 +29,17 @@
   dependencies:
     "@edge-runtime/primitives" "4.1.0"
 
-"@envelop/core@6.0.1", "@envelop/core@^6.0.1":
+"@envelop/core@6.0.2":
+  version "6.0.2"
+  resolved "https://registry.yarnpkg.com/@envelop/core/-/core-6.0.2.tgz#9d463ff0a655d15d5db5c32cfdaa7d69093a8b6c"
+  integrity sha512-ij63axb9Pq+fpdXWA2JFiV8Kg/GV2oJfbCgv73M+Rih1pdhQBr/fA9ixPpdRuTYqdsTIW1bvRiVQS140Hvz8DA==
+  dependencies:
+    "@envelop/instrumentation" "^2.0.1"
+    "@envelop/types" "^6.0.2"
+    "@whatwg-node/promise-helpers" "^2.0.2"
+    tslib "^2.5.0"
+
+"@envelop/core@^6.0.1":
   version "6.0.1"
   resolved "https://registry.yarnpkg.com/@envelop/core/-/core-6.0.1.tgz#9d3c29071f9d49f8b9fa2a7c98eec5d0ce5aa143"
   integrity sha512-wFH1atHzCeK+iFOpWOdbpybDh9SIujMsLMDxH4WvVGa/SIMZ4ktLxH4/7Zqr9d4pT7O1r6eDQd3j981OfusZtQ==
@@ -71,6 +81,14 @@
   version "6.0.1"
   resolved "https://registry.yarnpkg.com/@envelop/types/-/types-6.0.1.tgz#5dffdb48fa030ac849ecade0e3aeafabcfb993f4"
   integrity sha512-3XOc8X4FRZdKFMmSVDlHJSBIK4jKtzBpnnoKwI7Qoq1k8aqpYHJg2IXnNKpdOubB9xKsWZvIlqSCOWtAg4td+A==
+  dependencies:
+    "@whatwg-node/promise-helpers" "^2.0.2"
+    tslib "^2.5.0"
+
+"@envelop/types@^6.0.2":
+  version "6.0.2"
+  resolved "https://registry.yarnpkg.com/@envelop/types/-/types-6.0.2.tgz#9025e5c1fd84b741645e4f9de339268d222541bc"
+  integrity sha512-KL+uTonR2rFX3kbQnnPjvVGoBHzhZ1wL3I3DBOoj78ZrjKAFHntQH+1ASY0WrFVNjMYubyznKxfqKGZCbAsUsA==
   dependencies:
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.5.0"

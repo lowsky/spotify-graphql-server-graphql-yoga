@@ -16,7 +16,7 @@
     "start": "npm run build ; tsx --env-file=.env serverInit.ts"
   },
   "dependencies": {
-    "@envelop/core": "6.0.1",
+    "@envelop/core": "6.0.2",
     "@graphql-tools/mock": "10.1.5",
     "@graphql-yoga/plugin-response-cache": "4.1.1",
     "@whatwg-node/fetch": "0.12.1",
