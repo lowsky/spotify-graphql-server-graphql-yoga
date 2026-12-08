@@ -39,6 +39,16 @@
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.5.0"
 
+"@envelop/core@^6.0.2":
+  version "6.0.2"
+  resolved "https://registry.yarnpkg.com/@envelop/core/-/core-6.0.2.tgz#9d463ff0a655d15d5db5c32cfdaa7d69093a8b6c"
+  integrity sha512-ij63axb9Pq+fpdXWA2JFiV8Kg/GV2oJfbCgv73M+Rih1pdhQBr/fA9ixPpdRuTYqdsTIW1bvRiVQS140Hvz8DA==
+  dependencies:
+    "@envelop/instrumentation" "^2.0.1"
+    "@envelop/types" "^6.0.2"
+    "@whatwg-node/promise-helpers" "^2.0.2"
+    tslib "^2.5.0"
+
 "@envelop/instrumentation@^2.0.0":
   version "2.0.0"
   resolved "https://registry.yarnpkg.com/@envelop/instrumentation/-/instrumentation-2.0.0.tgz#893a07fa13089482e456489edbe7c4dff37cd22e"
@@ -55,10 +65,10 @@
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.5.0"
 
-"@envelop/response-cache@^10.0.1":
-  version "10.0.1"
-  resolved "https://registry.yarnpkg.com/@envelop/response-cache/-/response-cache-10.0.1.tgz#8817a79c7ca1e40a3c5c81af00738a1bce3d0668"
-  integrity sha512-VUwsk6e16d+MKInkE7B+gGufKOiGxxVrttq5Mqbsl6ryQ9jPFteH8IRppjxOQdfWq00yo/HRtg+feVWbNU2rMQ==
+"@envelop/response-cache@^10.0.2":
+  version "10.0.2"
+  resolved "https://registry.yarnpkg.com/@envelop/response-cache/-/response-cache-10.0.2.tgz#13d67a6b7e91847c5c563def2215c7a62e442970"
+  integrity sha512-iCOL4KZUGZP+uehHP8AgMNBGin3TsNihrkfjc2oeaapV5rVgyOouHy+unR9Zu+gZKwvhoLc7V1BiDx2mTDuunw==
   dependencies:
     "@graphql-tools/utils" "^13.0.0"
     "@whatwg-node/fetch" "^0.12.0"
@@ -71,6 +81,14 @@
   version "6.0.1"
   resolved "https://registry.yarnpkg.com/@envelop/types/-/types-6.0.1.tgz#5dffdb48fa030ac849ecade0e3aeafabcfb993f4"
   integrity sha512-3XOc8X4FRZdKFMmSVDlHJSBIK4jKtzBpnnoKwI7Qoq1k8aqpYHJg2IXnNKpdOubB9xKsWZvIlqSCOWtAg4td+A==
+  dependencies:
+    "@whatwg-node/promise-helpers" "^2.0.2"
+    tslib "^2.5.0"
+
+"@envelop/types@^6.0.2":
+  version "6.0.2"
+  resolved "https://registry.yarnpkg.com/@envelop/types/-/types-6.0.2.tgz#9025e5c1fd84b741645e4f9de339268d222541bc"
+  integrity sha512-KL+uTonR2rFX3kbQnnPjvVGoBHzhZ1wL3I3DBOoj78ZrjKAFHntQH+1ASY0WrFVNjMYubyznKxfqKGZCbAsUsA==
   dependencies:
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.5.0"
@@ -560,13 +578,13 @@
   resolved "https://registry.yarnpkg.com/@graphql-typed-document-node/core/-/core-3.2.0.tgz#5f3d96ec6b2354ad6d8a28bf216a1d97b5426861"
   integrity sha512-mB9oAsNCm9aM3/SOv4YtBMqZbYj10R7dkq8byBqxGY/ncFwhf2oQzMV+LCRlWoDSEBJ3COiR1yeDvMtsoOsuFQ==
 
-"@graphql-yoga/plugin-response-cache@4.1.1":
-  version "4.1.1"
-  resolved "https://registry.yarnpkg.com/@graphql-yoga/plugin-response-cache/-/plugin-response-cache-4.1.1.tgz#3ada8da21753b6ad4a912708f5781118dc77ec62"
-  integrity sha512-4zbFyIHFf5N4KS+DREoFMfwx3IHkjynMbxJntJiXCui1RrMiM6mSC/ujQsZW/WUf0pKnX1LJmNQ83W759IZ9LQ==
+"@graphql-yoga/plugin-response-cache@4.2.0":
+  version "4.2.0"
+  resolved "https://registry.yarnpkg.com/@graphql-yoga/plugin-response-cache/-/plugin-response-cache-4.2.0.tgz#234993aaff9c6e4960069a9c16a7421f56e1980d"
+  integrity sha512-5RzoRYR3k/NHpJaE3xSNH7K5enzp4/wQLnIZmJN4JOxJhobJXXe0wxluOf2Rus+8w0Ti2BsHXx2Mv59GNaABVg==
   dependencies:
-    "@envelop/core" "^6.0.1"
-    "@envelop/response-cache" "^10.0.1"
+    "@envelop/core" "^6.0.2"
+    "@envelop/response-cache" "^10.0.2"
     "@whatwg-node/promise-helpers" "^2.0.2"
 
 "@graphql-yoga/subscription@^6.0.0":
