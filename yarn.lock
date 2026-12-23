@@ -560,10 +560,10 @@
   resolved "https://registry.yarnpkg.com/@graphql-typed-document-node/core/-/core-3.2.0.tgz#5f3d96ec6b2354ad6d8a28bf216a1d97b5426861"
   integrity sha512-mB9oAsNCm9aM3/SOv4YtBMqZbYj10R7dkq8byBqxGY/ncFwhf2oQzMV+LCRlWoDSEBJ3COiR1yeDvMtsoOsuFQ==
 
-"@graphql-yoga/plugin-response-cache@4.2.0":
-  version "4.2.0"
-  resolved "https://registry.yarnpkg.com/@graphql-yoga/plugin-response-cache/-/plugin-response-cache-4.2.0.tgz#234993aaff9c6e4960069a9c16a7421f56e1980d"
-  integrity sha512-5RzoRYR3k/NHpJaE3xSNH7K5enzp4/wQLnIZmJN4JOxJhobJXXe0wxluOf2Rus+8w0Ti2BsHXx2Mv59GNaABVg==
+"@graphql-yoga/plugin-response-cache@4.2.1":
+  version "4.2.1"
+  resolved "https://registry.yarnpkg.com/@graphql-yoga/plugin-response-cache/-/plugin-response-cache-4.2.1.tgz#df378174cee5511f31262126d2ef50983d3a237c"
+  integrity sha512-XYhjRcHDRNnDa7OpkcP+KFboN7wMVpdFkacIAEZr4amVLYXWdx4UVjGIL3zEvVEmDnMgUQ9dc4YA6e4FM2U3vQ==
   dependencies:
     "@envelop/core" "^6.0.2"
     "@envelop/response-cache" "^10.0.2"
