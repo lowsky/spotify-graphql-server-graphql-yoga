@@ -475,6 +475,11 @@
   resolved "https://registry.yarnpkg.com/@fastify/busboy/-/busboy-3.1.1.tgz#af3aea7f1e52ec916d8b5c9dcc0f09d4c060a3fc"
   integrity sha512-5DGmA8FTdB2XbDeEwc/5ZXBl6UbBAyBOOLlPuBnZ/N1SwdH9Ii+cOX3tBROlDgcTXxjOYnLMVoKk9+FXAw0CJw==
 
+"@fastify/busboy@^3.2.3":
+  version "3.2.7"
+  resolved "https://registry.yarnpkg.com/@fastify/busboy/-/busboy-3.2.7.tgz#72ec0098e6cc5ec3168bb57fb35640e09b7341b6"
+  integrity sha512-IVR+ecpSAJX1VOn0VsDccT8dIqgekrpzxgDrZxdZoz+DCYh3OyYyaBS52zsz+qu6ruPeMrFo2fjZoMvp8SLYnQ==
+
 "@graphql-hive/logger@^1.1.1":
   version "1.1.1"
   resolved "https://registry.yarnpkg.com/@graphql-hive/logger/-/logger-1.1.1.tgz#67ba7cee2176e715dd7a76e84d349bd9e0b8cc93"
@@ -1173,7 +1178,15 @@
   resolved "https://registry.yarnpkg.com/@whatwg-node/events/-/events-0.1.0.tgz#1e7b4e4fd0d149b247ec0132b1030fe522282295"
   integrity sha512-PnnAP/o6QkgAdjcExKugzl5ZUqPVcv9lvgGz/to3Xe5Du/P5Zw6MzB8P8mI/B4mplYOYsr6AkXkb4plG0ydCow==
 
-"@whatwg-node/fetch@0.12.1", "@whatwg-node/fetch@^0.12.0":
+"@whatwg-node/fetch@0.12.2":
+  version "0.12.2"
+  resolved "https://registry.yarnpkg.com/@whatwg-node/fetch/-/fetch-0.12.2.tgz#d8042b5cdd07de37d44a8178b8e557df7c36323a"
+  integrity sha512-QITDgcQX+wWmhDMYknojAY7pM0qko1RMwIlCetI5SEZUeUmd8mLX8ree3oh5p2U+/Z1+7rab1hKoklbEIncEGQ==
+  dependencies:
+    "@whatwg-node/node-fetch" "^0.9.8"
+    urlpattern-polyfill "^10.0.0"
+
+"@whatwg-node/fetch@^0.12.0":
   version "0.12.1"
   resolved "https://registry.yarnpkg.com/@whatwg-node/fetch/-/fetch-0.12.1.tgz#81eaba6caaf3615987be27133d1b52d5308ec7a6"
   integrity sha512-MjSXerFVxhWwPXZMNp4b4Q3WZMEIqzinHVWuH5tF2LNGy4hHypqPJCNpaR6bEZbaGdlH+r5dRAmQ8bxowcetjQ==
@@ -1190,6 +1203,16 @@
     "@whatwg-node/disposablestack" "^0.1.0"
     "@whatwg-node/promise-helpers" "^2.0.0"
     tslib "^2.6.3"
+
+"@whatwg-node/node-fetch@^0.9.8":
+  version "0.9.8"
+  resolved "https://registry.yarnpkg.com/@whatwg-node/node-fetch/-/node-fetch-0.9.8.tgz#8dfc0d2472ddaa0b7dfcccae2d4d8ea19d9c63d5"
+  integrity sha512-QvUZO8JFpuchK7dyPYWeiaNshnAUUbnO1Hx+wTSnGZ1fQ9ibfgvAi7+PM9c+j0HlXlPj0PBHurfyY1N4MC2J1Q==
+  dependencies:
+    "@fastify/busboy" "^3.2.3"
+    "@whatwg-node/disposablestack" "^0.1.0"
+    "@whatwg-node/promise-helpers" "^2.0.2"
+    tslib "^2.9.1"
 
 "@whatwg-node/promise-helpers@^2.0.0":
   version "2.0.0"
